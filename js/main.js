@@ -13,5 +13,8 @@ window.addEventListener('click', function(event){
 			//зменшуємо лічильник, але не менше 1
 			counter.innerText = --counter.innerText;
 		}
-	}
+	}else if (event.target.closest('.cart-wrapper')) {
+	    //видаляємо товар з кошика
+	    event.target.closest('.cart-item').remove();
+    }
 });
