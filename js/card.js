@@ -54,5 +54,11 @@ window.addEventListener('click', function(event){
 
 		// відображаємо товар у кошику
 		cartWrapper.insertAdjacentHTML('beforeend', cartItemHTML);
+
+		toggleCartStatus();
+		calcCartPrice1();
 	}
 });
+
+toggleCartStatus();
+calcCartPrice1();
